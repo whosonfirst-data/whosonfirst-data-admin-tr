@@ -1,0 +1,77 @@
+{
+  "id": 9895094905,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"27.779,41.203,27.779,41.203",
+    "geom:latitude":41.203,
+    "geom:longitude":27.779,
+    "gn:population":56787,
+    "iso:country":"TR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9564781 (Ergene): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9564781"
+        },
+        {
+            "citation":"GeoNames division 9564781 (Ergene): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9564781"
+        },
+        {
+            "citation":"GeoNames division 9564781 (Ergene): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9564781"
+        },
+        {
+            "citation":"GeoNames division 9564781 (Ergene): a level 2 division under GeoNames division 738926 (Tekirda\u011f).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9564781"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Ergene"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632393,
+        85679223,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9564781
+    },
+    "wof:country":"TR",
+    "wof:geomhash":"d1173aa2875501f1322a04f82a78547e",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632393,
+            "county_id":9895094905,
+            "region_id":85679223
+        }
+    ],
+    "wof:id":9895094905,
+    "wof:lastmodified":1795895487,
+    "wof:name":"Ergene",
+    "wof:parent_id":85679223,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-tr",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    27.779,
+    41.203,
+    27.779,
+    41.203
+],
+  "geometry": {"coordinates":[27.779,41.203],"type":"Point"}
+}

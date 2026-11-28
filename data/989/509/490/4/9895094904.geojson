@@ -1,0 +1,77 @@
+{
+  "id": 9895094904,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"27.84557,37.83835,27.84557,37.83835",
+    "geom:latitude":37.83835,
+    "geom:longitude":27.84557,
+    "gn:population":265234,
+    "iso:country":"TR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9564466 (Efeler): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9564466"
+        },
+        {
+            "citation":"GeoNames division 9564466 (Efeler): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9564466"
+        },
+        {
+            "citation":"GeoNames division 9564466 (Efeler): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9564466"
+        },
+        {
+            "citation":"GeoNames division 9564466 (Efeler): a level 2 division under GeoNames division 322819 (Ayd\u0131n).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9564466"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Efeler"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632393,
+        85679195,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9564466
+    },
+    "wof:country":"TR",
+    "wof:geomhash":"8b7b0a90616a327181d5b182994b61c0",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632393,
+            "county_id":9895094904,
+            "region_id":85679195
+        }
+    ],
+    "wof:id":9895094904,
+    "wof:lastmodified":1795895487,
+    "wof:name":"Efeler",
+    "wof:parent_id":85679195,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-tr",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    27.84557,
+    37.83835,
+    27.84557,
+    37.83835
+],
+  "geometry": {"coordinates":[27.84557,37.83835],"type":"Point"}
+}

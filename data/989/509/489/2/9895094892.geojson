@@ -1,0 +1,77 @@
+{
+  "id": 9895094892,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"27.40806,38.62063,27.40806,38.62063",
+    "geom:latitude":38.62063,
+    "geom:longitude":27.40806,
+    "gn:population":199683,
+    "iso:country":"TR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9548477 (Yunusemre): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9548477"
+        },
+        {
+            "citation":"GeoNames division 9548477 (Yunusemre): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9548477"
+        },
+        {
+            "citation":"GeoNames division 9548477 (Yunusemre): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9548477"
+        },
+        {
+            "citation":"GeoNames division 9548477 (Yunusemre): a level 2 division under GeoNames division 304825 (Manisa).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9548477"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Yunusemre"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632393,
+        85679285,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9548477
+    },
+    "wof:country":"TR",
+    "wof:geomhash":"9fd035199280c1475862be5784d265f1",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632393,
+            "county_id":9895094892,
+            "region_id":85679285
+        }
+    ],
+    "wof:id":9895094892,
+    "wof:lastmodified":1795895487,
+    "wof:name":"Yunusemre",
+    "wof:parent_id":85679285,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-tr",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    27.40806,
+    38.62063,
+    27.40806,
+    38.62063
+],
+  "geometry": {"coordinates":[27.40806,38.62063],"type":"Point"}
+}

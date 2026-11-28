@@ -1,0 +1,77 @@
+{
+  "id": 9895094891,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"36.13829,36.15501,36.13829,36.15501",
+    "geom:latitude":36.15501,
+    "geom:longitude":36.13829,
+    "gn:population":134570,
+    "iso:country":"TR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9541389 (Defne): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9541389"
+        },
+        {
+            "citation":"GeoNames division 9541389 (Defne): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9541389"
+        },
+        {
+            "citation":"GeoNames division 9541389 (Defne): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9541389"
+        },
+        {
+            "citation":"GeoNames division 9541389 (Defne): a level 2 division under GeoNames division 312394 (Hatay).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9541389"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Defne"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632393,
+        85679331,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9541389
+    },
+    "wof:country":"TR",
+    "wof:geomhash":"7a3d905ffc0e4d8929346446ed1c1111",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632393,
+            "county_id":9895094891,
+            "region_id":85679331
+        }
+    ],
+    "wof:id":9895094891,
+    "wof:lastmodified":1795895487,
+    "wof:name":"Defne",
+    "wof:parent_id":85679331,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-tr",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    36.13829,
+    36.15501,
+    36.13829,
+    36.15501
+],
+  "geometry": {"coordinates":[36.13829,36.15501],"type":"Point"}
+}

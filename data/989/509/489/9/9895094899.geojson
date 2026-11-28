@@ -1,0 +1,77 @@
+{
+  "id": 9895094899,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"38.786,37.142,38.786,37.142",
+    "geom:latitude":37.142,
+    "geom:longitude":38.786,
+    "gn:population":360509,
+    "iso:country":"TR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9550246 (Eyy\u00fcbiye): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9550246"
+        },
+        {
+            "citation":"GeoNames division 9550246 (Eyy\u00fcbiye): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9550246"
+        },
+        {
+            "citation":"GeoNames division 9550246 (Eyy\u00fcbiye): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9550246"
+        },
+        {
+            "citation":"GeoNames division 9550246 (Eyy\u00fcbiye): a level 2 division under GeoNames division 298332 (\u015eanl\u0131urfa).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9550246"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Eyy\u00fcbiye"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632393,
+        85679441,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9550246
+    },
+    "wof:country":"TR",
+    "wof:geomhash":"71b1bbac6a1c14f5d68d0b43667460f5",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632393,
+            "county_id":9895094899,
+            "region_id":85679441
+        }
+    ],
+    "wof:id":9895094899,
+    "wof:lastmodified":1795895487,
+    "wof:name":"Eyy\u00fcbiye",
+    "wof:parent_id":85679441,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-tr",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    38.786,
+    37.142,
+    38.786,
+    37.142
+],
+  "geometry": {"coordinates":[38.786,37.142],"type":"Point"}
+}

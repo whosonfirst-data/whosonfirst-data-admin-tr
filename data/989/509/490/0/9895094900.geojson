@@ -1,0 +1,77 @@
+{
+  "id": 9895094900,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"38.79599,37.168,38.79599,37.168",
+    "geom:latitude":37.168,
+    "geom:longitude":38.79599,
+    "gn:population":347682,
+    "iso:country":"TR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9550541 (Haliliye): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9550541"
+        },
+        {
+            "citation":"GeoNames division 9550541 (Haliliye): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9550541"
+        },
+        {
+            "citation":"GeoNames division 9550541 (Haliliye): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9550541"
+        },
+        {
+            "citation":"GeoNames division 9550541 (Haliliye): a level 2 division under GeoNames division 298332 (\u015eanl\u0131urfa).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9550541"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Haliliye"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632393,
+        85679441,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9550541
+    },
+    "wof:country":"TR",
+    "wof:geomhash":"d2a0a7b6d4e10ac5861d017c9ffe8463",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632393,
+            "county_id":9895094900,
+            "region_id":85679441
+        }
+    ],
+    "wof:id":9895094900,
+    "wof:lastmodified":1795895487,
+    "wof:name":"Haliliye",
+    "wof:parent_id":85679441,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-tr",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    38.79599,
+    37.168,
+    38.79599,
+    37.168
+],
+  "geometry": {"coordinates":[38.79599,37.168],"type":"Point"}
+}

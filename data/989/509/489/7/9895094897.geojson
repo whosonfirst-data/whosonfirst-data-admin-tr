@@ -1,0 +1,77 @@
+{
+  "id": 9895094897,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"27.30377,40.9799,27.30377,40.9799",
+    "geom:latitude":40.9799,
+    "geom:longitude":27.30377,
+    "gn:population":179239,
+    "iso:country":"TR",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9549878 (S\u00fcleymanpa\u015fa): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9549878"
+        },
+        {
+            "citation":"GeoNames division 9549878 (S\u00fcleymanpa\u015fa): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9549878"
+        },
+        {
+            "citation":"GeoNames division 9549878 (S\u00fcleymanpa\u015fa): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9549878"
+        },
+        {
+            "citation":"GeoNames division 9549878 (S\u00fcleymanpa\u015fa): a level 2 division under GeoNames division 738926 (Tekirda\u011f).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9549878"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "S\u00fcleymanpa\u015fa"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632393,
+        85679223,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9549878
+    },
+    "wof:country":"TR",
+    "wof:geomhash":"7c7d81f94142548901627be7dfbd5c62",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632393,
+            "county_id":9895094897,
+            "region_id":85679223
+        }
+    ],
+    "wof:id":9895094897,
+    "wof:lastmodified":1795895487,
+    "wof:name":"S\u00fcleymanpa\u015fa",
+    "wof:parent_id":85679223,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-tr",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    27.30377,
+    40.9799,
+    27.30377,
+    40.9799
+],
+  "geometry": {"coordinates":[27.30377,40.9799],"type":"Point"}
+}
