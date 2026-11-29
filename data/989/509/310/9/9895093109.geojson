@@ -9,7 +9,20 @@
     "geom:bbox":"38.22897,37.74121,38.22897,37.74121",
     "geom:latitude":37.74121,
     "geom:longitude":38.22897,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"7732069",
+    "gn:asciiname":"Altinsehir",
+    "gn:country_code":"TR",
+    "gn:dem":685,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13591680,
+    "gn:latitude":37.74121,
+    "gn:longitude":38.22897,
+    "gn:modification_date":"2026-03-08",
+    "gn:name":"Alt\u0131n\u015fehir",
     "gn:population":26153,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890460579 (Merkez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13591680: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13591680"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093109,
-    "wof:lastmodified":1795747472,
+    "wof:lastmodified":1795933194,
     "wof:name":"Alt\u0131n\u015fehir",
     "wof:parent_id":890460579,
     "wof:placetype":"locality",
