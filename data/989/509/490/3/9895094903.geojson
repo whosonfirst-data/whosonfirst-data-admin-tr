@@ -9,7 +9,20 @@
     "geom:bbox":"40.72473,37.31714,40.72473,37.31714",
     "geom:latitude":37.31714,
     "geom:longitude":40.72473,
+    "gn:admin1_code":"72",
+    "gn:admin2_code":"9552222",
+    "gn:asciiname":"Artuklu",
+    "gn:country_code":"TR",
+    "gn:dem":985,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9552222,
+    "gn:latitude":37.31714,
+    "gn:longitude":40.72473,
+    "gn:modification_date":"2014-09-17",
+    "gn:name":"Artuklu",
     "gn:population":148066,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9552222 (Artuklu): a level 2 division under GeoNames division 304794 (Mardin).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9552222"
+        },
+        {
+            "citation":"GeoNames row 9552222: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9552222"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094903,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"Artuklu",
     "wof:parent_id":85679481,
     "wof:placetype":"county",

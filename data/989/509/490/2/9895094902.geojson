@@ -9,7 +9,20 @@
     "geom:bbox":"43.56962,38.5407,43.56962,38.5407",
     "geom:latitude":38.5407,
     "geom:longitude":43.56962,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"9550938",
+    "gn:asciiname":"Ipekyolu",
+    "gn:country_code":"TR",
+    "gn:dem":2342,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9550938,
+    "gn:latitude":38.5407,
+    "gn:longitude":43.56962,
+    "gn:modification_date":"2025-05-26",
+    "gn:name":"\u0130pekyolu",
     "gn:population":274902,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9550938 (\u0130pekyolu): a level 2 division under GeoNames division 298113 (Van).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9550938"
+        },
+        {
+            "citation":"GeoNames row 9550938: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9550938"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094902,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"\u0130pekyolu",
     "wof:parent_id":85679509,
     "wof:placetype":"county",

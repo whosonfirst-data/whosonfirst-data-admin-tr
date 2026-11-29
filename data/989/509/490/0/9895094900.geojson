@@ -9,7 +9,20 @@
     "geom:bbox":"38.79599,37.168,38.79599,37.168",
     "geom:latitude":37.168,
     "geom:longitude":38.79599,
+    "gn:admin1_code":"63",
+    "gn:admin2_code":"9550541",
+    "gn:asciiname":"Haliliye",
+    "gn:country_code":"TR",
+    "gn:dem":504,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9550541,
+    "gn:latitude":37.168,
+    "gn:longitude":38.79599,
+    "gn:modification_date":"2024-01-31",
+    "gn:name":"Haliliye",
     "gn:population":347682,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9550541 (Haliliye): a level 2 division under GeoNames division 298332 (\u015eanl\u0131urfa).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9550541"
+        },
+        {
+            "citation":"GeoNames row 9550541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9550541"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094900,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"Haliliye",
     "wof:parent_id":85679441,
     "wof:placetype":"county",

@@ -9,7 +9,20 @@
     "geom:bbox":"39.713,40.988,39.713,40.988",
     "geom:latitude":40.988,
     "geom:longitude":39.713,
+    "gn:admin1_code":"61",
+    "gn:admin2_code":"9549891",
+    "gn:asciiname":"Ortahisar",
+    "gn:country_code":"TR",
+    "gn:dem":150,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9549891,
+    "gn:latitude":40.988,
+    "gn:longitude":39.713,
+    "gn:modification_date":"2024-01-31",
+    "gn:name":"Ortahisar",
     "gn:population":306286,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9549891 (Ortahisar): a level 2 division under GeoNames division 738647 (Trabzon).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9549891"
+        },
+        {
+            "citation":"GeoNames row 9549891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9549891"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094898,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"Ortahisar",
     "wof:parent_id":85679383,
     "wof:placetype":"county",

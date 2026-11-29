@@ -9,7 +9,20 @@
     "geom:bbox":"27.40806,38.62063,27.40806,38.62063",
     "geom:latitude":38.62063,
     "geom:longitude":27.40806,
+    "gn:admin1_code":"45",
+    "gn:admin2_code":"9548477",
+    "gn:asciiname":"Yunusemre",
+    "gn:country_code":"TR",
+    "gn:dem":52,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9548477,
+    "gn:latitude":38.62063,
+    "gn:longitude":27.40806,
+    "gn:modification_date":"2014-09-17",
+    "gn:name":"Yunusemre",
     "gn:population":199683,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9548477 (Yunusemre): a level 2 division under GeoNames division 304825 (Manisa).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9548477"
+        },
+        {
+            "citation":"GeoNames row 9548477: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9548477"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094892,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"Yunusemre",
     "wof:parent_id":85679285,
     "wof:placetype":"county",

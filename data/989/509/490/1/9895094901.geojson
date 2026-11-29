@@ -9,7 +9,20 @@
     "geom:bbox":"43.37418,38.52723,43.37418,38.52723",
     "geom:latitude":38.52723,
     "geom:longitude":43.37418,
+    "gn:admin1_code":"65",
+    "gn:admin2_code":"9550890",
+    "gn:asciiname":"Tusba",
+    "gn:country_code":"TR",
+    "gn:dem":1699,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9550890,
+    "gn:latitude":38.52723,
+    "gn:longitude":43.37418,
+    "gn:modification_date":"2024-01-31",
+    "gn:name":"Tu\u015fba",
     "gn:population":138123,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9550890 (Tu\u015fba): a level 2 division under GeoNames division 298113 (Van).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9550890"
+        },
+        {
+            "citation":"GeoNames row 9550890: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9550890"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094901,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"Tu\u015fba",
     "wof:parent_id":85679509,
     "wof:placetype":"county",

@@ -9,7 +9,20 @@
     "geom:bbox":"27.84557,37.83835,27.84557,37.83835",
     "geom:latitude":37.83835,
     "geom:longitude":27.84557,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"9564466",
+    "gn:asciiname":"Efeler",
+    "gn:country_code":"TR",
+    "gn:dem":57,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9564466,
+    "gn:latitude":37.83835,
+    "gn:longitude":27.84557,
+    "gn:modification_date":"2017-12-03",
+    "gn:name":"Efeler",
     "gn:population":265234,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9564466 (Efeler): a level 2 division under GeoNames division 322819 (Ayd\u0131n).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9564466"
+        },
+        {
+            "citation":"GeoNames row 9564466: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9564466"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094904,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"Efeler",
     "wof:parent_id":85679195,
     "wof:placetype":"county",

@@ -9,7 +9,20 @@
     "geom:bbox":"38.786,37.142,38.786,37.142",
     "geom:latitude":37.142,
     "geom:longitude":38.786,
+    "gn:admin1_code":"63",
+    "gn:admin2_code":"9550246",
+    "gn:asciiname":"Eyyuebiye",
+    "gn:country_code":"TR",
+    "gn:dem":501,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9550246,
+    "gn:latitude":37.142,
+    "gn:longitude":38.786,
+    "gn:modification_date":"2024-01-31",
+    "gn:name":"Eyy\u00fcbiye",
     "gn:population":360509,
+    "gn:timezone":"Europe/Istanbul",
     "iso:country":"TR",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9550246 (Eyy\u00fcbiye): a level 2 division under GeoNames division 298332 (\u015eanl\u0131urfa).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9550246"
+        },
+        {
+            "citation":"GeoNames row 9550246: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9550246"
         }
     ],
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895094899,
-    "wof:lastmodified":1795895487,
+    "wof:lastmodified":1795933194,
     "wof:name":"Eyy\u00fcbiye",
     "wof:parent_id":85679441,
     "wof:placetype":"county",
